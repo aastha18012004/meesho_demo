@@ -1,0 +1,42 @@
+[
+  {
+    "productId": "P101",
+    "name": "Wireless Noise-Canceling Headphones",
+    "description": "Over-ear Bluetooth headphones with noise cancellation and 20-hour battery life.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2lyZWxlc3MlMjBoZWFkcGhvbmVzfGVufDB8fDB8fHww",
+    "sellers": [
+      { "sellerId": "S1", "sellerName": "AudioMart", "price": 1999, "rating": 4.5, "deliveryTime": "2-3 days" },
+      { "sellerId": "S2", "sellerName": "SoundWorld", "price": 2099, "rating": 4.3, "deliveryTime": "3 days" }
+    ]
+  },
+  {
+    "productId": "P102",
+    "name": "Wireless Bluetooth Headphones",
+    "description": "Bluetooth wireless over-ear headphones with 20hr battery backup and ANC.",
+    "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=500&q=80",
+    "sellers": [
+      { "sellerId": "S3", "sellerName": "MegaDeals", "price": 1899, "rating": 4.1, "deliveryTime": "4 days" },
+      { "sellerId": "S4", "sellerName": "TechStore", "price": 2050, "rating": 4.7, "deliveryTime": "2 days" }
+    ]
+  },
+  {
+    "productId": "P103",
+    "name": "Cotton Printed Kurti",
+    "description": "Elegant cotton kurti with floral print, perfect for summer casual wear.",
+    "image": "https://images.unsplash.com/photo-1585386959984-a415522b01e3?auto=format&fit=crop&w=500&q=80",
+    "sellers": [
+      { "sellerId": "S5", "sellerName": "TrendyWear", "price": 499, "rating": 4.8, "deliveryTime": "2 days" },
+      { "sellerId": "S6", "sellerName": "EthnicStore", "price": 479, "rating": 4.3, "deliveryTime": "3-4 days" }
+    ]
+  },
+  {
+    "productId": "P106",
+    "name": "Running Shoes",
+    "description": "Lightweight running shoes with breathable mesh and cushioned sole.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80",
+    "sellers": [
+      { "sellerId": "S10", "sellerName": "FitGear", "price": 1799, "rating": 4.6, "deliveryTime": "3 days" },
+      { "sellerId": "S11", "sellerName": "Sportify", "price": 1699, "rating": 4.4, "deliveryTime": "2 days" }
+    ]
+  }
+]
